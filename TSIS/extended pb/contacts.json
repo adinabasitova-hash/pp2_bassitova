@@ -1,0 +1,131 @@
+[
+  {
+    "first_name": "Adina",
+    "last_name": "Bassitova",
+    "email": "basitovaa@bk.ru",
+    "birthday": "2007-12-28",
+    "group": "Family",
+    "phones": [
+      {
+        "phone": "87078972007",
+        "type": "mobile"
+      }
+    ]
+  },
+  {
+    "first_name": "Adiya",
+    "last_name": "Ilyassova",
+    "email": "dusya@gmail.com",
+    "birthday": "2007-09-27",
+    "group": "Work",
+    "phones": [
+      {
+        "phone": "87072345116",
+        "type": "work"
+      },
+      {
+        "phone": "87072048216",
+        "type": "mobile"
+      }
+    ]
+  },
+  {
+    "first_name": "Karina",
+    "last_name": "Kuttybai",
+    "email": "karishaa@mail.ru",
+    "birthday": "2007-10-22",
+    "group": "Friends",
+    "phones": [
+      {
+        "phone": "87070091035",
+        "type": "mobile"
+      }
+    ]
+  },
+  {
+    "first_name": "Bella",
+    "last_name": "Niyaz",
+    "email": "belka@gmail.com",
+    "birthday": "2007-06-18",
+    "group": "Work",
+    "phones": [
+      {
+        "phone": "87079867886",
+        "type": "work"
+      }
+    ]
+  },
+  {
+    "first_name": "Zhanel",
+    "last_name": null,
+    "email": "zhanel@kbtu.kz",
+    "birthday": "2005-09-30",
+    "group": "Other",
+    "phones": [
+      {
+        "phone": "87082302008",
+        "type": "mobile"
+      }
+    ]
+  },
+  {
+    "first_name": "Aliya",
+    "last_name": null,
+    "email": null,
+    "birthday": null,
+    "group": "Family",
+    "phones": [
+      {
+        "phone": "87072345678",
+        "type": "home"
+      },
+      {
+        "phone": "87772310505",
+        "type": "mobile"
+      }
+    ]
+  },
+  {
+    "first_name": "Dimash",
+    "last_name": "Uteulov",
+    "email": "dishman@gmail.com",
+    "birthday": "2006-01-07",
+    "group": "Friends",
+    "phones": [
+      {
+        "phone": "87072345612",
+        "type": "mobile"
+      },
+      {
+        "phone": "87272001122",
+        "type": "home"
+      }
+    ]
+  },
+  {
+    "first_name": "Madina",
+    "last_name": "Tursynbekova",
+    "email": "madina.t@mail.ru",
+    "birthday": "2006-06-21",
+    "group": "Friends",
+    "phones": [
+      {
+        "phone": "87079103705",
+        "type": "mobile"
+      }
+    ]
+  },
+  {
+    "first_name": "Aya",
+    "last_name": "Kapalbayeva",
+    "email": "aya.k@gmail.com",
+    "birthday": "2005-11-14",
+    "group": "Other",
+    "phones": [
+      {
+        "phone": "87076399001",
+        "type": "mobile"
+      }
+    ]
+  }
+]
